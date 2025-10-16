@@ -1,14 +1,15 @@
 import './App.css'
-function Welcome(){
-  return(<> welcome to all</>)
-}
+import Footer from './components/Footer'
+import Header from './components/Header'
+import StudentProfile from './components/StudentProfile'
 
-function App() {
-
-  return (
+function App(){
+  return(
     <>
-      <h1>hey</h1>
-       <Welcome/ > </>
+    <Header />
+     <StudentProfile />
+     <Footer />
+     </>
   )
 }
 
